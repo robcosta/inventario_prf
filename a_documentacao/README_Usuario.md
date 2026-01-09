@@ -1,4 +1,4 @@
-/**
+
  * ============================================================
  * README USUÁRIO — INVENTÁRIO PATRIMONIAL 2025
  * ============================================================
@@ -127,5 +127,3 @@ Se quiser, no próximo passo posso:
 * Gerar **versão PDF dos READMEs**
 * Criar **checklist de homologação**
 * Preparar **manual ilustrado (prints)**
-
-*/
